@@ -1,0 +1,24 @@
+# Ignore Python virtual environments
+*venv/
+venv/
+.venv/
+bin/
+lib/
+include/
+etc/
+share/
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore scratchpad/draft notebooks/draft folders
+generate_charts.py
+kaggle_downloader.py
+outdated_files/
+
+# Ignore personal notes
+note.md
+
+# General Python/Mac ignores
+__pycache__/
+venv/

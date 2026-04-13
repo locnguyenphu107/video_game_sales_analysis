@@ -1,0 +1,10 @@
+kagglehub
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+plotly
+wordcloud
+Pillow
+scikit-learn
