@@ -104,7 +104,7 @@ Japan's sales correlate weakly with North America (~0.40–0.50), the lowest of 
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/<your-username>/video-game-sales-analysis.git
+git clone https://github.com/locnguyenphu107/video_game_sales_analysis.git
 cd video-game-sales-analysis
 ```
 
